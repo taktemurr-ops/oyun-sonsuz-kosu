@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: e4fe0a4debf3ee25cc20d27bf518846457e58da4
   arcade_motoru:
     git:
       url: https://github.com/taktemurr-ops/arcade-motoru
-      ref: c1547fd3b814b320215bc76d5c42fb1116bb6f43
+      ref: 8961996015fa5345392e7fedfb4ee9f7741880f3
 
 dev_dependencies:
   flutter_test:
